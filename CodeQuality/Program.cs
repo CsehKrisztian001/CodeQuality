@@ -14,14 +14,12 @@
             Console.WriteLine($"{message.Split(" ")[0]}\n{message.Split(" ")[1]}");
             message = "GPU CPU NPU FPU";
             Console.WriteLine($"{message.Split(" ")[0]}\n{message.Split(" ")[1]}\n{message.Split(" ")[2]}\n{message.Split(" ")[3]}");}
-            else splitmethod("alma körte banán");
+            else SplitMethod("alma körte banán");
         }
 
-        static void splitmethod(string message)
+        static void SplitMethod(string message)
         {var parts = message.Split(" ");
             foreach (var part in parts)
             {Console.WriteLine(part);}}
-
-        static void unusedmethod(){Console.WriteLine("This method is never called.");}
     }
 }
